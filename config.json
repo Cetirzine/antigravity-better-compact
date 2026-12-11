@@ -1,0 +1,26 @@
+{
+  "thresholdTokens": "auto",
+  "modelThresholds": {},
+  "fallbackThresholdTokens": 512000,
+  "warnPct": 0.7,
+  "critPct": 0.88,
+  "userGauge": true,
+  "compactDirectives": "",
+  "rehydrate": {
+    "enabled": true,
+    "maxFiles": 5,
+    "perFileTokens": 6000,
+    "totalTokens": 30000,
+    "includeReadOnlyFiles": true
+  },
+  "pins": {
+    "maxAutoPins": 40,
+    "maxPinChars": 6000
+  },
+  "errors": {
+    "maxOpen": 4,
+    "excerptChars": 3000,
+    "maxAgeSteps": 300
+  },
+  "debugPayload": false
+}

@@ -1,0 +1,27 @@
+{
+  "name": "better-compact",
+  "displayName": "Better Compact",
+  "version": "0.1.0",
+  "description": "给 Antigravity 补上 PreCompact / PostCompact：按模型自动标定压缩阈值，水位预警让模型提前落盘交接单，临界时注入压缩保留指令，压缩后确定性回注用户约束原文、未解决报错原文与活跃源码当前内容。零额外模型调用、零第三方依赖。",
+  "logo": "assets/logo.svg",
+  "license": "MIT",
+  "keywords": [
+    "context",
+    "compaction",
+    "precompact",
+    "rehydration",
+    "token",
+    "antigravity"
+  ],
+  "suggestedPrompts": [
+    "查看 Better Compact 当前会话的上下文水位、约束和将回注的文件",
+    "把 Better Compact 的预警水位调到 60%",
+    "PIN: src/geometry/ 目录禁止修改"
+  ],
+  "author": {
+    "name": "Cetirzine",
+    "url": "https://github.com/Cetirzine"
+  },
+  "homepage": "https://github.com/Cetirzine/antigravity-better-compact",
+  "repository": "https://github.com/Cetirzine/antigravity-better-compact"
+}

@@ -1,0 +1,19 @@
+{
+  "better-compact": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/bc_hook.py SessionStart",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/bc_hook.py PreInvocation",
+        "timeout": 10
+      }
+    ]
+  }
+}
